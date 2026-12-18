@@ -1,0 +1,30 @@
+# Hand Control
+
+Ứng dụng Android (Kotlin) điều khiển điện thoại bằng cử chỉ tay qua camera trước.
+
+## Tính năng
+
+- Nhận diện bàn tay bằng MediaPipe Tasks Vision, xử lý ngay trên thiết bị
+- Điều khiển điện thoại bằng cử chỉ thông qua Accessibility Service
+- Hiệu chỉnh cử chỉ (màn hình Calibrate)
+- Hỗ trợ ARCore (tùy chọn, không bắt buộc)
+- Ô tiện ích Quick Settings để bật/tắt nhanh
+- Dịch vụ nền dùng camera (foreground service)
+
+## Yêu cầu
+
+- Android 8.0 (API 26) trở lên
+- Camera trước
+- Quyền: Camera, Accessibility, Notification Listener
+
+## Công nghệ
+
+- Kotlin, Gradle (AGP 8.5.2, Kotlin 1.9.24)
+- MediaPipe Tasks Vision 0.10.14
+- ARCore 1.44.0
+- CameraX (camera2) 1.3.4
+
+## Build
+
+```bash
+./gradlew assembleDebug
